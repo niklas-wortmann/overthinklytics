@@ -52,6 +52,11 @@ Backend prerequisites (optional, depending on which backend you run):
 
 1. Ensure the virtual environment exists
 
+```shell
+cd apps/django-backend
+uv sync
+uv run manage.py test
+```
 `cd apps/django-backend`
 `uv sync`
 `uv run manage.py test` runs the tests manually
